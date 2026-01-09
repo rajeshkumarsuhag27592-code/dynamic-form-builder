@@ -1,0 +1,1 @@
+self.__RSC_CSS_MANIFEST={"__entry_css__":{"/home/alphacode/Desktop/Project/dynamic-form-builder/app/page":["/home/alphacode/Desktop/Project/dynamic-form-builder/styles/globals.css"]}}
